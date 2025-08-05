@@ -1,0 +1,334 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1.5rem; /* Aumentado o padding */
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0; /* Remove a margem padrão */
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px; /* Aumentado o espaçamento */
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Melhorias na seção de cursos com flexbox */
+#cursos ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+#cursos li {
+    background-color: #f4f4f4; /* Cor de fundo suave */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex: 1 1 250px; /* Item base de 250px, flexível */
+    text-align: left;
+    transition: transform 0.3s ease; /* Efeito de transição */
+}
+
+#cursos li:hover {
+    transform: translateY(-5px); /* Efeito de elevação ao passar o mouse */
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem;
+    /* Rodapé não mais fixo, evita sobreposição de conteúdo */
+    position: relative;
+    width: 100%;
+    margin-top: 2rem; /* Garante espaço após a última seção */
+}
+
+form {
+    max-width: 450px; /* Aumenta a largura do formulário */
+    margin: auto;
+}
+
+form label {
+    display: block;
+    margin-top: 15px; /* Aumenta o espaçamento entre os campos */
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px; /* Aumenta o padding para melhor toque/clique */
+    margin-top: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background-color: #333;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #555;
+}
+
+.imagem-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.imagem-container img {
+    width: 30%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+/* Media Query para responsividade em telas menores */
+@media (max-width: 768px) {
+    header, footer {
+        padding: 1rem;
+    }
+    
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .imagem-container {
+        flex-direction: column;
+    }
+
+    .imagem-container img {
+        width: 80%; /* Aumenta a largura das imagens em telas pequenas */
+        margin-bottom: 20px;
+    }
+    
+    form {
+        max-width: 90%;
+    }
+}
+/* Estilo do botão de alto contraste */
+#toggle-contrast {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.high-contrast {
+    background-color: #121212; /* Fundo cinza bem escuro */
+    color: #f1f1f1; 
+}
+
+.high-contrast header,
+.high-contrast footer {
+    background-color: #212121; 
+    color: #f1f1f1;
+}
+
+.high-contrast nav a {
+    color: #b0b0ff; 
+}
+
+.high-contrast section {
+    background-color: #121212;
+    color: #f1f1f1;
+}
+
+.high-contrast #cursos li {
+    background-color: #2a2a2a; /* Um cinza um pouco mais claro para os boxes */
+    color: #f1f1f1;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+}
+
+.high-contrast input,
+.high-contrast textarea {
+    background-color: #3a3a3a; /* Cinza médio para os campos de formulário */
+    color: #f1f1f1;
+    border: 1px solid #666;
+}
+
+.high-contrast button,
+.high-contrast #toggle-contrast {
+    background-color: #b0b0ff; /* O mesmo azul claro para os botões */
+    color: #121212; /* Texto escuro nos botões */
+    border: none;
+}
+/* Novos estilos para a seção de detalhes dos cursos */
+#detalhes-cursos {
+    background-color: #f8f8f8;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+#detalhes-cursos h2 {
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.cursos-detalhes-container {
+    display: grid;
+    /* Faz os cartões se adaptarem à tela, tornando o layout responsivo automaticamente */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 0 1rem;
+}
+
+.curso-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.curso-card:hover {
+    transform: translateY(-5px);
+}
+
+.curso-card h3 {
+    color: #333;
+    margin-top: 0;
+}
+
+.curso-card p {
+    color: #666;
+    flex-grow: 1; /* Garante que o texto ocupe o espaço para alinhar os botões */
+}
+
+.curso-info {
+    margin: 1.5rem 0;
+}
+
+.curso-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.curso-info li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.btn-inscricao {
+    background-color: #555;
+    color: #fff;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    margin-top: auto; /* Alinha o botão na parte inferior */
+    transition: background-color 0.3s ease;
+}
+
+.btn-inscricao:hover {
+    background-color: #000;
+}
+
+/* Garante responsividade em telas menores */
+@media (max-width: 768px) {
+    .cursos-detalhes-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Estilos para a nova seção de desconto */
+#desconto-pcd {
+    background-color: #e6f7ff; /* Um azul claro e suave */
+    padding: 3rem 1rem;
+    text-align: center;
+    border-top: 5px solid #007bff; /* Linha de destaque para chamar a atenção */
+    margin: 2rem 0;
+}
+
+#desconto-pcd h2 {
+    color: #007bff;
+    margin-bottom: 1rem;
+}
+
+#desconto-pcd p {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.desconto-info {
+    max-width: 600px;
+    margin: 2rem auto;
+    text-align: left;
+}
+
+.desconto-info ol {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+.desconto-info li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.btn-contato {
+    background-color: #007bff;
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn-contato:hover {
+    background-color: #0056b3;
+}
+
+/* Estilo para a pequena nota de desconto no cartão do curso */
+small {
+    font-size: 0.85rem;
+    color: #0056b3;
+    font-style: italic;
+    display: block; /* Garante que a linha fique abaixo do valor */
+    margin-top: 5px;
+}

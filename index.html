@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capacitação Digital Inclusiva</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Capacitação Digital Inclusiva</h1>
+        <button id="toggle-contrast">Alto Contraste</button>
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section id="sobre">
+        <h2>Sobre o Projeto</h2>
+        <p>Nosso projeto visa capacitar pessoas com deficiência na área de TI, promovendo sua inclusão no mercado de trabalho. Acreditamos que a tecnologia é uma ferramenta poderosa para quebrar barreiras e criar oportunidades, permitindo que as PCDs desenvolvam habilidades valiosas e encontrem seu lugar no mundo profissional.</p>
+    </section>
+
+    <section id="cursos">
+        <h2>Cursos Oferecidos</h2>
+        <ul>
+            <li>
+                <h3>Introdução à Programação</h3>
+                <p>Aprenda os conceitos fundamentais da lógica de programação e algoritmos, preparando a base para qualquer área de tecnologia.</p>
+            </li>
+            <li>
+                <h3>Desenvolvimento Web</h3>
+                <p>Crie sites e aplicações interativas usando as principais linguagens do mercado: HTML, CSS e JavaScript.</p>
+            </li>
+            <li>
+                <h3>Banco de Dados</h3>
+                <p>Domine a arte de organizar, armazenar e manipular dados, uma habilidade essencial para qualquer desenvolvedor ou analista.</p>
+            </li>
+            <li>
+                <h3>Acessibilidade Digital</h3>
+                <p>Entenda como construir sites e aplicativos que podem ser usados por todas as pessoas, incluindo aquelas com deficiência.</p>
+            </li>
+            <li>
+                <h3>Curso de Testes de Software para PcDs</h3>
+                <p>Especialmente focado em Pessoas com Deficiência, este curso ensina a identificar e reportar bugs, garantindo a qualidade de softwares e aplicações.</p>
+            </li>
+        </ul>
+    </section>
+    <section id="detalhes-cursos">
+        <h2>Conheça Nossos Cursos em Detalhes</h2>
+
+        <div class="cursos-detalhes-container">
+
+            <article class="curso-card">
+                <h3>Introdução à Programação</h3>
+                <p>Este curso é a porta de entrada para o mundo da tecnologia. Aborda a lógica de programação e algoritmos de forma didática e acessível, ideal para quem nunca teve contato com a área.</p>
+                <div class="curso-info">
+                    <ul>
+                        <b><br>
+                        <small>(Aula online ou presencial)</small>
+                        <li><b>Duração:</b> 40 horas</li>
+                        <li><b>Certificado:</b> Incluso</li>
+                        <li><b>Pré-requisitos:</b> Nenhum</li>
+                    </ul>
+                </div>
+                <a href="#" class="btn-inscricao">Inscreva-se</a>
+            </article>
+
+            <article class="curso-card">
+                <h3>Desenvolvimento Web</h3>
+                <p>Aprenda a construir sites e aplicações do zero usando HTML, CSS e JavaScript. Este curso foca em criar interfaces responsivas e acessíveis para todos os usuários.</p>
+                <div class="curso-info">
+                    <ul>
+                        <li><b></li>
+                        <small>(Aula online ou presencial)</small>
+                        <li><b>Duração:</b> 60 horas</li>
+                        <li><b>Certificado:</b> Incluso</li>
+                        <li><b>Pré-requisitos:</b> Lógica de Programação</li>
+                    </ul>
+                </div>
+                <a href="#" class="btn-inscricao">Inscreva-se</a>
+            </article>
+
+            </div>
+    </section>
+
+    <section id="desconto-pcd">
+    <h2>Especial para Pessoas com Deficiência</h2>
+    <p>Para tornar a capacitação digital ainda mais acessível, oferecemos um <strong> um local proprio para</strong> Pessoas com Deficiência.</p>
+
+    <div class="desconto-info">
+        <p>Para solicitar sua vaga especial, siga estes passos:</p>
+        <ol>
+            <li>Entre em contato conosco através do formulário abaixo.</li>
+            <li>No campo de mensagem, informe que deseja participar.</li>
+            <li>Nossa equipe responderá com as instruções para o envio do seu comprovante de deficiência.</li>
+        </ol>
+    </div>
+
+    <a href="#contato" class="btn-contato">Solicite seu Desconto Agora!</a>
+</section>
+    <section id="imagens">
+        <h2>Inclusão no Mercado de Trabalho</h2>
+        <div class="imagem-container">
+            <img src="images/pcd1.jpg" alt="Pessoa com deficiência 1 trabalhando em um computador" />
+            <img src="images/pcd2.jpg" alt="Pessoa com deficiência 2 trabalhando em um computador" />
+            <img src="images/pcd3.jpg" alt="Pessoa com deficiência 3 trabalhando em um computador" />
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required aria-required="true">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required aria-required="true">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" required aria-required="true"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Capacitação Digital Inclusiva. Todos os direitos reservados.</p>
+    </footer>
+    <script>
+    document.getElementById('toggle-contrast').addEventListener('click', function() {
+        document.body.classList.toggle('high-contrast');
+    });
+</script>
+</body>
+</html>
